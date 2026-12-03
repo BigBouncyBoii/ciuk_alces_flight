@@ -1,14 +1,14 @@
 # Workload 2B: Radio Propagation
 
-**The Case of the Mysterious Transmission** asks which source and propagation conditions best explain the archived receiver trace. Allow 35–45 minutes, up to 60 minutes including computation and discussion. [Printed briefing, RAD pages 1–6](../2b.pdf)
+**The Case of the Mysterious Transmission** asks which source and propagation conditions best explain the archived receiver trace. Allow 35–45 minutes, up to 60 minutes including computation and discussion. [Printed briefing, RAD pages 1–6](../../../2b.pdf)
 
-**Marks:** 18. **Required for scoring:** four configurations, four receiver comparisons and three resolution levels ([TECHNICAL-COMPLETION.md](../cluster-research/workload-2/TECHNICAL-COMPLETION.md)).
+**Marks:** 18. **Required for scoring:** four configurations, four receiver comparisons and three resolution levels ([TECHNICAL-COMPLETION.md](../TECHNICAL-COMPLETION.md)).
 
-Cluster files: `~/research/workload-2/propagation/` (copy in [cluster-research/workload-2/propagation/](../cluster-research/workload-2/propagation/)). Quick reference: [README](../cluster-research/workload-2/propagation/README.md).
+Cluster files: `~/research/workload-2/propagation/`, mirrored in this folder. Quick reference: [README](README.md). These notes (`NOTES-2B.md`) exist only in the repo, not on the cluster.
 
 ## The question
 
-The recovered 2021 evidence includes a receiver recording, [archived-receiver.csv](../cluster-research/workload-2/propagation/archived-receiver.csv), with 800 time steps of amplitude. **Which source position and environment produce a signal like it?**
+The recovered 2021 evidence includes a receiver recording, [archived-receiver.csv](archived-receiver.csv), with 800 time steps of amplitude. **Which source position and environment produce a signal like it?**
 
 The simulator `wave.cpp` models a radio pulse on a 200 × 150 grid. The receiver is at (160, 75).
 
@@ -35,7 +35,7 @@ Each run's simulated receiver signal is compared with the archive recording usin
 Run everything from `cd ~/research` on the cluster.
 
 - [x] **1. Build the simulators.** Run `bash workload-2/propagation/build.sh`. Expect `PASS: All three MIST propagation models compiled successfully.`
-- [x] **2. Run four supplied experiments** from [experiments.csv](../cluster-research/workload-2/propagation/experiments.csv), for example IDs 0, 2, 5 and 7, which cover every environment and every source: `sbatch --array=0,2,5,7 workload-2/propagation/run_experiments.sh` (job 32)
+- [x] **2. Run four supplied experiments** from [experiments.csv](experiments.csv), for example IDs 0, 2, 5 and 7, which cover every environment and every source: `sbatch --array=0,2,5,7 workload-2/propagation/run_experiments.sh` (job 32)
 - [x] **3. Plot and compare each one** once `squeue -u "$USER"` is empty: `bash workload-2/propagation/plot_experiment.sh N` for N in 0, 2, 5 and 7.
 - [ ] Record the prediction and result for the additional supplied configuration and save the hypothesis shortlist in the viewer (RAD 3–4).
 - [x] **4. Run the resolution comparison (job 36).** Submit `sbatch --export=ALL,MIST_ENV=open,MIST_SOURCE=C --array=1,2,4 workload-2/propagation/run_resolution.sh`, then run `bash workload-2/propagation/plot_resolution.sh open C`.
@@ -116,7 +116,7 @@ Findings:
 
 ## Evidence board
 
-Use the four entries requested on RAD page 6. The team's recorded results below can support each entry. Include the relevant configurations, numerical results and one or two plots. [Handout](../2b.pdf#page=6)
+Use the four entries requested on RAD page 6. The team's recorded results below can support each entry. Include the relevant configurations, numerical results and one or two plots. [Handout](../../../2b.pdf#page=6)
 
 | Required entry | Evidence to use |
 | --- | --- |

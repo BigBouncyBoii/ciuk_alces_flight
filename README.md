@@ -1,20 +1,30 @@
-# ciuk_alces_flight
+# MIST Site 03 investigation
 
 Team notes for the **CIUK 2026 Student Cluster Challenge** (MIST Site 03 scenario).
 
-## The story so far
+## Team summary
 
-The Moosebird Institute of Supercomputing and Technology (MIST) was founded in 1978 and closed in 2021. MIST Control has restored equipment from its Site 03, and each team runs it as a small cluster: one login node and three compute nodes.
+On 17 March 2021, before the institute closed, Site 03 recorded ten minutes of radio data. In 2026 our team tested the restored cluster, verified all four pieces of the recording and put them back together. We used that recording and the site archives to investigate two questions. What produced the radio bursts? What did people see at the abandoned site three years later? [Challenge briefing](workload%202.pdf) · [Archive recovery](workload-1/SUMMARY.md)
 
-1. **Calibration (done).** Slurm job 8 rendered the calibration spectrogram `CAL-2026-001`. It shows a clean test tone at **1406.4 MHz** from 65 to 104 s, which confirms the scheduler, compute nodes and Python environment work. See [calibration/](calibration/).
-2. **Unexpected jobs.** Straight after the calibration, jobs 9–12 (`archive-scan-01..03`, `mist-restore-2021`) ran under the `mist-archive` account. They recovered a 2021 observation, `OBS-2021-0317-B`, as four Archive Data Blocks.
-3. **Workload 1, the Archive Reconstruction (PASS).** Slurm array job 13 checked all four blocks' SHA-256 against `SHA256SUMS`, and all passed. The blocks were joined in order into `results/reconstructed/OBS-2021-0317-B.f32`, and `mist-check-evidence 13` returned **PASS**. See [workload-1/SUMMARY.md](workload-1/SUMMARY.md).
-4. **Workload 2 (released).** There are four investigation pathways, and the team combines its findings into a final evidence statement. One team member must also collect the sealed Site 03 evidence envelope from MIST Control.
+| Investigation | What we found |
+| --- | --- |
+| 2A · Signal | Faint bursts repeat near **1409 MHz**. A 78-second pattern fits six of eight archived event times. A 39-second pattern fits all eight but predicts eight extra events. [Signal report](workload-2a/SUMMARY.md) |
+| 2B · Radio paths | We tested 27 combinations. A simulated transmitter sending across open ground from the **North Service Yard** gave the closest match. The **South Equipment Compound** fit almost as well. [Simulation results](cluster-research/workload-2/propagation/NOTES-2B.md) |
+| 2C · AI audit | The old classifier was right **84.67%** of the time across 600 examples. We could reproduce its published **94.04%** by counting only the 403 examples where it was at least 80% confident. [Evaluation records](cluster-research/workload-2/ai-audit/historical-archive/evaluation-records.csv) |
+| 2D · Site records | The 2021 logs confirm the recording finished. The instrument settings are incomplete, so interference from site equipment remains possible. In 2024 a patrol found footprints and a portable light near the computing annex and reported a tall figure that appeared to have antlers. [Site investigation](workload-2d/site03-analysis.md) |
+
+### Our conclusion about the Flying Moose
+
+**A local transmitter could explain the radio bursts. Whether anyone deliberately sent them remains unknown.** The North Service Yard is an interesting lead because the old plan puts the computing annex nearby. That places our closest simulated source near the later sighting, but the events were three years apart and a second location fits the recording almost as well. [Site plan](cluster-research/workload-2/systems/maps/site03-plan-1987.pdf) · [Simulation results](cluster-research/workload-2/propagation/NOTES-2B.md)
+
+**Someone dressed as the Flying Moose could explain the sighting.** The legend predates the institute. The patrol’s 2024 account fits the synthetic fur and two antler-shaped pieces recovered in 2026. Those items could also have been unrelated material in storage. Their owner, the identity of the figure and any connection to the 2021 signal remain unknown. [Security report](cluster-research/workload-2/systems/archive/site03-security-incident-2024.txt) · [Recovery inventory](cluster-research/workload-2/systems/archive/site03-recovery-inventory-2026.txt)
+
+## Investigation handouts
 
 | Pathway | Topic | Marks | Handout | Cluster folder |
 | --- | --- | --- | --- | --- |
-| 2A | Signal investigation: "The Case of the Mysterious Signal" | 18 | On cluster: [README](cluster-research/workload-2/signal/README.md), [PART-1](cluster-research/workload-2/signal/PART-1.md), [PART-2](cluster-research/workload-2/signal/PART-2.md) | `workload-2/signal/` |
-| 2B | Radio propagation | – | On cluster: [README](cluster-research/workload-2/propagation/README.md) | `workload-2/propagation/` |
+| 2A | Signal investigation: "The Case of the Mysterious Signal" | 18 | [Part 1 transcript](workload-2/2A-part1-signal-handout.md) · [scan](2A%20part1.pdf) · on cluster: [PART-1](cluster-research/workload-2/signal/PART-1.md), [PART-2](cluster-research/workload-2/signal/PART-2.md) | `workload-2/signal/` |
+| 2B | Radio propagation | 18 | On cluster: [README](cluster-research/workload-2/propagation/README.md) | `workload-2/propagation/` |
 | 2C | AI audit: "The Case of the Suspiciously Confident Computer" | 18 | [Transcript](workload-2/2C-ai-audit-handout.md) · [scan](2C.pdf) | `workload-2/ai-audit/` |
 | 2D | Systems forensics: "The Ghost in the Machine" | 3 | [Transcript](workload-2/2D-systems-forensics-handout.md) · [scan](2d.pdf) | `workload-2/systems/` |
 
@@ -42,7 +52,8 @@ Notes:
 | [plan.md](plan.md) | Team checklist, findings table and ARC-A (Workload 1) handout transcript ([scan](2026-12-03%2014-43.pdf)) |
 | [calibration/](calibration/) | Calibration spectrogram, Slurm log, job script and measured results |
 | [workload-1/](workload-1/) | [Summary](workload-1/SUMMARY.md), our completed verification and reconstruction scripts ([jobs/](workload-1/jobs/)), and a noise-level plot of the observation |
-| [workload-2/](workload-2/) | Transcripts of the 2C and 2D handouts |
+| [workload-2/](workload-2/) | Transcripts of the 2A Part 1, 2C and 2D handouts |
+| [NOTES-2B.md](cluster-research/workload-2/propagation/NOTES-2B.md) | Workload 2B notes and results (inside the cluster mirror, next to the propagation files) |
 | [cluster-research/](cluster-research/) | Snapshot of the cluster's `~/research`, without the archive blocks, the 983 MB `.f32` or `.venv` |
 | `2026-12-03 14-29.pdf` | Handout scan (not yet transcribed) |
 
