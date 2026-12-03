@@ -1,0 +1,13 @@
+MIST custom experiment 22
+Environment: ridge
+Source: B
+Resolution: 1x
+Pulse width: 8
+Compute node: node03
+Started: 2026-12-03T15:57:23+00:00
+Peak receiver step: 447
+Simulation complete: 800 time steps
+Receiver measurements: receiver.csv
+Elapsed wall time: 0.426 seconds
+PASS: Custom experiment 22 plotted; NRMSE 0.07196
+Custom experiment 22 complete

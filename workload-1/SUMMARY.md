@@ -66,12 +66,12 @@ Logs: `~/research/results/evidence-intake-13_{0..3}.log` (copies in [cluster-res
 These were read-only checks with no interpretation, as the handout asked.
 
 - The file is raw little-endian float32 with no header. All values are finite, the mean is about 0, the standard deviation is about 1.13 and the range is about −6.4 to +6.4.
-- No fixed channel layout (128 to 4,096 channels) and no steady tone stands out.
-- The signal power (standard deviation per segment) rises and falls smoothly through **exactly 4 cycles across the file**, between about 0.65 and 1.4. Pure noise would not do this.
+- Workload 2A's `render_recovered_observation.py` gives the layout: a **4,096 × 60,000** array (frequency channels × time samples), stored one channel after another and covering **1400–1425.6 MHz over 600 s**.
+- The noise level (standard deviation per segment of the file) rises and falls smoothly through **exactly 4 cycles from start to end**, between about 0.65 and 1.4. Because the file is stored by channel, the x-axis below is **frequency**: the noise level ripples 4 times across the 25.6 MHz band. That looks like the receiver's frequency response, not the signal Workload 2A asks you to find.
 
-![Power envelope across OBS-2021-0317-B](OBS-2021-0317-B-envelope.png)
+![Noise level along OBS-2021-0317-B (x = fraction of file = 1400 → 1425.6 MHz)](OBS-2021-0317-B-envelope.png)
 
-Without the sample rate and format we cannot convert this to physical units or say what causes it. That is left for Workload 2.
+Interpreting the observation is left for Workload 2A.
 
 ## Context and open questions
 

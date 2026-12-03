@@ -71,11 +71,11 @@ int main(int argc, char* argv[]) {
 
             // TODO 1: Determine whether this bin is a local maximum.
             // Compare bins[b] with its immediate neighbours.
-            bool local_peak = TODO_LOCAL_PEAK;
+            bool local_peak = (bins[b] > bins[b - 1]) && (bins[b] > bins[b + 1]);
 
             // TODO 2: Apply the detection threshold.
             // A candidate must be both a local peak and sufficiently strong.
-            bool candidate = TODO_DETECTION_RULE;
+            bool candidate = local_peak && (score >= threshold);
 
             if (candidate) {
 

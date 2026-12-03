@@ -119,6 +119,9 @@ int main(int argc, char** argv) {
     // Generate predicted event times between 0 and duration
     // using the supplied period and phase.
     std::vector<double> predicted;
+    for (double t = phase; t <= duration; t += period) {
+        predicted.push_back(t);
+    }
 
     // TODO 2:
     // Match predicted events to archived measurements.
@@ -126,6 +129,24 @@ int main(int argc, char** argv) {
     // Each archived measurement may be matched at most once.
     int matched = 0;
     double total_error = 0.0;
+    std::vector<bool> used(predicted.size(), false);
+    for (const auto& record : archive) {
+        int nearest = -1;
+        double smallest = record.uncertainty;
+        for (size_t i = 0; i < predicted.size(); ++i) {
+            if (used[i]) continue;
+            double error = std::abs(predicted[i] - record.time);
+            if (error <= smallest) {
+                nearest = static_cast<int>(i);
+                smallest = error;
+            }
+        }
+        if (nearest >= 0) {
+            used[nearest] = true;
+            ++matched;
+            total_error += smallest;
+        }
+    }
 
     // TODO 3:
     // Calculate:
@@ -134,13 +155,19 @@ int main(int argc, char** argv) {
     // - mean absolute timing error: total_error / matched
     //
     // Handle zero denominators safely.
-    double match_fraction = 0.0;
-    double prediction_precision = 0.0;
-    double mean_error = 0.0;
+    double match_fraction = archive.empty()
+        ? 0.0
+        : static_cast<double>(matched) / archive.size();
+    double prediction_precision = predicted.empty()
+        ? 0.0
+        : static_cast<double>(matched) / predicted.size();
+    double mean_error = matched > 0
+        ? total_error / matched
+        : 0.0;
 
     // STUDENT CHECKPOINT:
     // Change this to true only after completing TODOs 1, 2 and 3.
-    const bool implementation_complete = false;
+    const bool implementation_complete = true;
 
     if (!implementation_complete) {
         std::cerr << "INCOMPLETE: Finish the three comparison TODOs "

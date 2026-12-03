@@ -1,0 +1,310 @@
+[
+  {
+    "time": "2021-03-17T08:34:51Z",
+    "source": "authentication",
+    "type": "log_event",
+    "host": "site03-login01",
+    "detail": "sshd[1821]: Accepted publickey for ellis from 10.3.0.12 port 48210 ssh2"
+  },
+  {
+    "time": "2021-03-17T08:34:51Z",
+    "source": "authentication",
+    "type": "log_event",
+    "host": "site03-login01",
+    "detail": "systemd-logind[702]: New session 114 of user ellis."
+  },
+  {
+    "time": "2021-03-17T08:42:10Z",
+    "source": "scheduler-accounting",
+    "type": "job_start",
+    "host": "compute01",
+    "detail": "job=41021 user=ellis name=cal-check state=STARTED"
+  },
+  {
+    "time": "2021-03-17T08:48:32Z",
+    "source": "scheduler-accounting",
+    "type": "job_end",
+    "host": "compute01",
+    "detail": "job=41021 user=ellis name=cal-check state=COMPLETED"
+  },
+  {
+    "time": "2021-03-17T08:50:58Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "compute01",
+    "detail": "scheduler: dispatch job=41022 user=ellis name=array-diag"
+  },
+  {
+    "time": "2021-03-17T08:51:04Z",
+    "source": "scheduler-accounting",
+    "type": "job_start",
+    "host": "compute01",
+    "detail": "job=41022 user=ellis name=array-diag state=STARTED"
+  },
+  {
+    "time": "2021-03-17T08:57:19Z",
+    "source": "scheduler-accounting",
+    "type": "job_end",
+    "host": "compute01",
+    "detail": "job=41022 user=ellis name=array-diag state=COMPLETED"
+  },
+  {
+    "time": "2021-03-17T08:57:19Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "compute01",
+    "detail": "scheduler: complete job=41022 state=COMPLETED"
+  },
+  {
+    "time": "2021-03-17T08:58:42Z",
+    "source": "authentication",
+    "type": "log_event",
+    "host": "site03-login01",
+    "detail": "sshd[1904]: Accepted publickey for vale from 10.3.0.18 port 49322 ssh2"
+  },
+  {
+    "time": "2021-03-17T08:58:42Z",
+    "source": "authentication",
+    "type": "log_event",
+    "host": "site03-login01",
+    "detail": "systemd-logind[702]: New session 115 of user vale."
+  },
+  {
+    "time": "2021-03-17T09:00:00Z",
+    "source": "scheduler-accounting",
+    "type": "job_start",
+    "host": "compute01",
+    "detail": "job=41023 user=vale name=obs-capture state=STARTED"
+  },
+  {
+    "time": "2021-03-17T09:00:00Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "compute01",
+    "detail": "scheduler: start job=41023 user=vale name=obs-capture"
+  },
+  {
+    "time": "2021-03-17T09:00:56Z",
+    "source": "authentication",
+    "type": "log_event",
+    "host": "site03-login01",
+    "detail": "sshd[1941]: Accepted publickey for mercer from 10.3.0.21 port 50118 ssh2"
+  },
+  {
+    "time": "2021-03-17T09:00:56Z",
+    "source": "authentication",
+    "type": "log_event",
+    "host": "site03-login01",
+    "detail": "systemd-logind[702]: New session 116 of user mercer."
+  },
+  {
+    "time": "2021-03-17T09:01:12Z",
+    "source": "scheduler-accounting",
+    "type": "job_start",
+    "host": "compute02",
+    "detail": "job=41024 user=mercer name=ai-telemetry state=STARTED"
+  },
+  {
+    "time": "2021-03-17T09:01:12Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "compute02",
+    "detail": "scheduler: start job=41024 user=mercer name=ai-telemetry"
+  },
+  {
+    "time": "2021-03-17T09:02:00Z",
+    "source": "scheduler-accounting",
+    "type": "job_start",
+    "host": "compute02",
+    "detail": "job=41025 user=vale name=archive-stage state=STARTED"
+  },
+  {
+    "time": "2021-03-17T09:02:00Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "compute02",
+    "detail": "scheduler: start job=41025 user=vale name=archive-stage"
+  },
+  {
+    "time": "2021-03-17T09:02:16Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "compute02",
+    "detail": "archive-agent: staging directory opened path=/archive/staging/2021-0317"
+  },
+  {
+    "time": "2021-03-17T09:03:41Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "compute02",
+    "detail": "archive-agent: metadata inventory requested dataset=OBS-2021-0317-B"
+  },
+  {
+    "time": "2021-03-17T09:04:07Z",
+    "source": "authentication",
+    "type": "log_event",
+    "host": "site03-login01",
+    "detail": "sshd[2017]: Accepted publickey for vale from 10.3.0.44 port 51732 ssh2"
+  },
+  {
+    "time": "2021-03-17T09:04:07Z",
+    "source": "authentication",
+    "type": "log_event",
+    "host": "site03-login01",
+    "detail": "systemd-logind[702]: New session 117 of user vale."
+  },
+  {
+    "time": "2021-03-17T09:04:07Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "site03-login01",
+    "detail": "audit: session opened user=vale session=117"
+  },
+  {
+    "time": "2021-03-17T09:04:26Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "site03-login01",
+    "detail": "audit: configuration inventory requested target=instrument-interface"
+  },
+  {
+    "time": "2021-03-17T09:05:03Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "compute02",
+    "detail": "archive-agent: manifest generation started dataset=OBS-2021-0317-B"
+  },
+  {
+    "time": "2021-03-17T09:05:49Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "site03-login01",
+    "detail": "audit: configuration inventory completed status=PARTIAL"
+  },
+  {
+    "time": "2021-03-17T09:06:39Z",
+    "source": "authentication",
+    "type": "log_event",
+    "host": "site03-login01",
+    "detail": "systemd-logind[702]: Removed session 117."
+  },
+  {
+    "time": "2021-03-17T09:06:39Z",
+    "source": "authentication",
+    "type": "log_event",
+    "host": "site03-login01",
+    "detail": "systemd-logind[702]: Session 117 logged out. Waiting for processes to exit."
+  },
+  {
+    "time": "2021-03-17T09:06:39Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "site03-login01",
+    "detail": "audit: session closed user=vale session=117"
+  },
+  {
+    "time": "2021-03-17T09:07:14Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "compute02",
+    "detail": "archive-agent: manifest generation completed status=OK"
+  },
+  {
+    "time": "2021-03-17T09:08:30Z",
+    "source": "scheduler-accounting",
+    "type": "job_end",
+    "host": "compute02",
+    "detail": "job=41025 user=vale name=archive-stage state=COMPLETED"
+  },
+  {
+    "time": "2021-03-17T09:08:30Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "compute02",
+    "detail": "scheduler: complete job=41025 state=COMPLETED"
+  },
+  {
+    "time": "2021-03-17T09:09:48Z",
+    "source": "scheduler-accounting",
+    "type": "job_end",
+    "host": "compute02",
+    "detail": "job=41024 user=mercer name=ai-telemetry state=COMPLETED"
+  },
+  {
+    "time": "2021-03-17T09:09:48Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "compute02",
+    "detail": "scheduler: complete job=41024 state=COMPLETED"
+  },
+  {
+    "time": "2021-03-17T09:10:00Z",
+    "source": "scheduler-accounting",
+    "type": "job_end",
+    "host": "compute01",
+    "detail": "job=41023 user=vale name=obs-capture state=COMPLETED"
+  },
+  {
+    "time": "2021-03-17T09:10:00Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "compute01",
+    "detail": "scheduler: complete job=41023 state=COMPLETED"
+  },
+  {
+    "time": "2021-03-17T09:11:05Z",
+    "source": "scheduler-accounting",
+    "type": "job_start",
+    "host": "compute01",
+    "detail": "job=41026 user=ellis name=archive-sync state=STARTED"
+  },
+  {
+    "time": "2021-03-17T09:11:05Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "compute01",
+    "detail": "scheduler: start job=41026 user=ellis name=archive-sync"
+  },
+  {
+    "time": "2021-03-17T09:12:41Z",
+    "source": "scheduler-accounting",
+    "type": "job_end",
+    "host": "compute01",
+    "detail": "job=41026 user=ellis name=archive-sync state=COMPLETED"
+  },
+  {
+    "time": "2021-03-17T09:12:41Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "compute01",
+    "detail": "scheduler: complete job=41026 state=COMPLETED"
+  },
+  {
+    "time": "2021-03-17T09:13:02Z",
+    "source": "authentication",
+    "type": "log_event",
+    "host": "site03-login01",
+    "detail": "systemd-logind[702]: Removed session 116."
+  },
+  {
+    "time": "2021-03-17T09:13:02Z",
+    "source": "authentication",
+    "type": "log_event",
+    "host": "site03-login01",
+    "detail": "systemd-logind[702]: Session 116 logged out. Waiting for processes to exit."
+  },
+  {
+    "time": "2021-03-17T09:14:00Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "site03-login01",
+    "detail": "audit: configuration comparison requested"
+  },
+  {
+    "time": "2021-03-17T09:14:02Z",
+    "source": "system-events",
+    "type": "log_event",
+    "host": "site03-login01",
+    "detail": "audit: comparison unavailable reason=baseline-record-missing"
+  }
+]

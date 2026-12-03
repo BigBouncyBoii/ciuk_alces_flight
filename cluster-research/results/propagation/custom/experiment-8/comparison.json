@@ -1,0 +1,8 @@
+{
+  "id": 8,
+  "environment": "open",
+  "source": "C",
+  "resolution": 1,
+  "pulse_width": 12,
+  "nrmse": 0.01592376
+}
