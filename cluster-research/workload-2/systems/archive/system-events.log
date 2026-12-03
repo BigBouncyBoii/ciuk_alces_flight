@@ -1,0 +1,26 @@
+# MIST SITE 03 — RECOVERED SYSTEM EVENTS
+# Date: 2021-03-17
+# Source: site03 operations archive
+# Status: PARTIAL RECORD
+# All timestamps: UTC
+
+2021-03-17T08:50:58Z compute01 scheduler: dispatch job=41022 user=ellis name=array-diag
+2021-03-17T08:57:19Z compute01 scheduler: complete job=41022 state=COMPLETED
+2021-03-17T09:00:00Z compute01 scheduler: start job=41023 user=vale name=obs-capture
+2021-03-17T09:01:12Z compute02 scheduler: start job=41024 user=mercer name=ai-telemetry
+2021-03-17T09:02:00Z compute02 scheduler: start job=41025 user=vale name=archive-stage
+2021-03-17T09:02:16Z compute02 archive-agent: staging directory opened path=/archive/staging/2021-0317
+2021-03-17T09:03:41Z compute02 archive-agent: metadata inventory requested dataset=OBS-2021-0317-B
+2021-03-17T09:04:07Z site03-login01 audit: session opened user=vale session=117
+2021-03-17T09:04:26Z site03-login01 audit: configuration inventory requested target=instrument-interface
+2021-03-17T09:05:03Z compute02 archive-agent: manifest generation started dataset=OBS-2021-0317-B
+2021-03-17T09:05:49Z site03-login01 audit: configuration inventory completed status=PARTIAL
+2021-03-17T09:06:39Z site03-login01 audit: session closed user=vale session=117
+2021-03-17T09:07:14Z compute02 archive-agent: manifest generation completed status=OK
+2021-03-17T09:08:30Z compute02 scheduler: complete job=41025 state=COMPLETED
+2021-03-17T09:09:48Z compute02 scheduler: complete job=41024 state=COMPLETED
+2021-03-17T09:10:00Z compute01 scheduler: complete job=41023 state=COMPLETED
+2021-03-17T09:11:05Z compute01 scheduler: start job=41026 user=ellis name=archive-sync
+2021-03-17T09:12:41Z compute01 scheduler: complete job=41026 state=COMPLETED
+2021-03-17T09:14:00Z site03-login01 audit: configuration comparison requested
+2021-03-17T09:14:02Z site03-login01 audit: comparison unavailable reason=baseline-record-missing

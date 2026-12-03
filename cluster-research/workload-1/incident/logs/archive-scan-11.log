@@ -1,0 +1,19 @@
+MIST ARCHIVE RECOVERY SERVICE
+=============================
+Service: archive-indexer
+Archive: MIST-2021
+Status: RECOVERY REQUEST RECEIVED
+
+Job ID: 11
+Compute node: node01
+Started: 2026-12-03 14:36:26 UTC
+
+Scanning archived observation index...
+SCAN 3/3: ASSOCIATED RECORDS IDENTIFIED
+Archive entry: OBS-2021-0317-B
+Associated collections: SCIENTIFIC / ADMINISTRATIVE
+Archive status: INDEX AVAILABLE
+Recovery note: Scientific observations and institutional records have separate provenance.
+Recovery note: An archive index is not evidence of a record's accuracy.
+
+Scan completed.

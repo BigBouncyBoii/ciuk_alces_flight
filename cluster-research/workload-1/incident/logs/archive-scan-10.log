@@ -1,0 +1,18 @@
+MIST ARCHIVE RECOVERY SERVICE
+=============================
+Service: archive-indexer
+Archive: MIST-2021
+Status: RECOVERY REQUEST RECEIVED
+
+Job ID: 10
+Compute node: node01
+Started: 2026-12-03 14:35:41 UTC
+
+Scanning archived observation index...
+SCAN 2/3: OBSERVATION RECORD LOCATED
+Archive entry: OBS-2021-0317-B
+Original observation date: 2021-03-17
+Record category: Scientific observation
+Recovery note: Observation data requires restoration and integrity verification.
+
+Scan completed.

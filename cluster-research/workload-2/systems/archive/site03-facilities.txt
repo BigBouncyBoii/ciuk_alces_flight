@@ -1,0 +1,22 @@
+MIST SITE 03 — HISTORICAL FACILITIES INDEX
+ARCHIVE REF SITE03-FAC-1987-04
+SOURCE Facilities and Estates Records
+STATUS PARTIAL ARCHIVE
+
+FACILITY CODE: S03-OBS
+NAME: Old Observatory Grounds
+HISTORICAL USE: Instrument operations and associated services
+
+FACILITY CODE: S03-NY
+NAME: North Service Yard
+HISTORICAL USE: Site utilities, storage and service access
+
+FACILITY CODE: S03-SC
+NAME: South Equipment Compound
+HISTORICAL USE: Equipment servicing and environmental monitoring
+
+FACILITY CODE: S03-OPS
+NAME: Main Operations Building
+HISTORICAL USE: Administration and network services
+
+END OF RECOVERED INDEX

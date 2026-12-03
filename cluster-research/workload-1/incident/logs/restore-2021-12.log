@@ -1,0 +1,19 @@
+MIST ARCHIVE RECOVERY SERVICE
+=============================
+Service: archive-restorer
+Archive: MIST-2021
+
+Job ID: 12
+Compute node: node01
+Started: 2026-12-03 14:36:41 UTC
+
+Locating archived observation...
+Archive Data Blocks recovered: 4
+Observation: OBS-2021-0317-B
+Recovery destination: MIST protected evidence archive
+Recovery status: COMPLETE
+
+SHA256:
+78f30a36cee862105b049b0ec2f5a5afced2ffa9cc9c953b455e649f360a3ef8  /users/demouser/mist-incident/evidence/OBS-2021-0317-B.npz
+
+Archive recovery completed.

@@ -1,0 +1,71 @@
+========================================================
+                     MIST SITE 03
+               HISTORICAL SLURM JOB LEDGER
+========================================================
+
+ARCHIVE REF: SITE03-SCHED-2021-0317
+DATE:        17 MARCH 2021
+SOURCE:      Recovered scheduler accounting extract
+STATUS:      PARTIAL RECORD
+
+NOTE FROM OPERATIONS:
+
+"These are job records, not a personality test."
+                              - Morgan Ellis
+
+--------------------------------------------------------
+JOBID   START     END       USER      JOB NAME
+--------------------------------------------------------
+
+41021   08:42:10  08:48:32  ellis     cal-check
+41022   08:51:04  08:57:19  ellis     array-diag
+41023   09:00:00  09:10:00  vale      obs-capture
+41024   09:01:12  09:09:48  mercer    ai-telemetry
+41025   09:02:00  09:08:30  vale      archive-stage
+41026   09:11:05  09:12:41  ellis     archive-sync
+
+--------------------------------------------------------
+OBSERVATION REFERENCE
+--------------------------------------------------------
+
+OBSERVATION: OBS-2021-0317-B
+WINDOW:      09:00:00 - 09:10:00
+
+--------------------------------------------------------
+ARCHIVE RECORD
+--------------------------------------------------------
+
+Extract generated from recovered Site 03
+scheduler accounting records.
+
+Times shown in Site 03 local system time.
+
+This extract contains job identifiers, recorded
+start and end times, submitting account names
+and scheduler job names.
+
+Additional scheduler fields are retained in
+the machine-readable accounting archive.
+
+--------------------------------------------------------
+MIST OPERATIONS NOTICE
+--------------------------------------------------------
+
+Personnel are reminded that job names should
+be sufficiently descriptive for operational
+recordkeeping.
+
+The following job names remain discouraged:
+
+    test
+    test2
+    final-test
+    final-final-test
+    please-work
+
+Requests to reserve the job name "coffee-break"
+for maintenance personnel are still pending.
+
+========================================================
+                    END OF RECORD
+========================================================

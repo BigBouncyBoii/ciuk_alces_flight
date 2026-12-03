@@ -1,0 +1,11 @@
+MIST SITE 03 - EVIDENCE INTAKE
+Slurm Array Job: 13
+Array Task: 1
+Compute Node: node01
+Verifying archive-block-01
+Block path: /users/miststudent/research/workload-1/archive-blocks/archive-block-01
+Size:     245760000 bytes
+Expected: 7b6f3f5efe741fcca612aee0586c408f9ceb449a5006c54bfda94d97cee9ff0b
+Actual:   7b6f3f5efe741fcca612aee0586c408f9ceb449a5006c54bfda94d97cee9ff0b
+PASS: archive-block-01 verified.
+Task completed.

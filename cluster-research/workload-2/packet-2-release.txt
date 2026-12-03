@@ -1,0 +1,24 @@
+MIST SITE 03 — PACKET 2 INVESTIGATION
+
+MIST Control has authorised further investigation of the recovered observation and associated site records.
+
+Four investigation pathways are available in research/workload-2/:
+
+2A — Signal Investigation (signal/)
+2B — Radio Propagation Investigation (propagation/)
+2C — AI Audit (ai-audit/)
+2D — Systems Forensics (systems/)
+
+Each pathway examines a different aspect of the incident. Team members may investigate them independently before bringing their findings together.
+
+Read the README.md in your assigned investigation directory before beginning.
+
+Treat processing results, simulations, system records and AI-generated assessments as evidence to evaluate, not conclusions to accept.
+
+Record your methods, observations, alternative explanations and uncertainties.
+
+PHYSICAL EVIDENCE REQUIRED:
+Send one team member to MIST Control to collect your team's sealed Site 03 evidence envelope.
+
+Your team will combine its findings into a final evidence statement.
+
