@@ -21,10 +21,27 @@ Bring the team’s cluster online, complete the standard Site 03 calibration and
 - [ ] Compare the output with the procedure’s expected result and record whether the system is functioning as expected.
 - [ ] Examine the resulting observation and write down what it shows, citing the relevant output.
 
+## Parallel task — find a reference for the observation
+
+One teammate can do this on the login node while the others run calibration. The aim is to have a reference ready when the new observation arrives. The handout says the restored archive contains job scripts, files and logs.
+
+- [ ] Locate the archive using the login welcome message, the team account’s README or MIST Control. Record its path.
+- [ ] Look for a previous calibration log, example observation or description of the expected output. Record the most relevant file path and the line or value that makes it useful.
+- [ ] When the calibration team has an output path, compare the same field in both files. Record the expected and observed values, including units if applicable. If the archive gives no baseline, record that and ask MIST Control what to use.
+
+From inside the archive directory, this lists candidate files up to three levels deep. It only reads directory entries and uses no compute job.
+
+```sh
+find . -maxdepth 3 -type f \( -iname '*calib*' -o -iname '*observ*' -o -iname '*readme*' -o -iname '*.log' \) -print | head -80
+```
+
+Open a relevant text file with `less`. In a long file, type `/calib` and press Enter to jump to a matching line.
+
 ## Team findings
 
 | Item | Team entry |
 | --- | --- |
 | Calibration output file or job ID | |
+| Archive reference file and line | |
 | Expected and actual result | |
 | Observation and supporting evidence | |
