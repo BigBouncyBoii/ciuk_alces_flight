@@ -2,7 +2,7 @@
 
 Team notes for the **CIUK 2026 Student Cluster Challenge** (MIST Site 03 scenario).
 
-[Evidence report and board plan · The Signal and the Flying Moose](evidence-report.md)
+[Evidence board · The Signal and the Flying Moose](evidence-report.md)
 
 ## Team summary
 

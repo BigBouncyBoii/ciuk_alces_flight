@@ -1,28 +1,39 @@
 # The Signal and the Flying Moose
 
-**Site 03 evidence report and board plan · CIUK 2026 Student Cluster Challenge**
+*MIST Site 03 · CIUK 2026 Student Cluster Challenge*
 
-Read each row from left to right. Use the captions below on the board and keep the dates visible so visitors can distinguish the original recording from our later investigation.
+## Introduction · Two mysteries at Site 03
 
-## Top row · Introduction → Calibration → Workload 1
+On **17 March 2021**, Site 03 recorded ten minutes of radio activity. On **12 April 2024**, after the research site had closed, a security patrol saw a tall figure moving between the buildings. The local paper invoked the legend of the Flying Moose. In 2026, we reopened the radio archive to ask what made the bursts and whether the patrol’s story could help explain them. [Challenge briefing](workload%202.pdf) · [Moosebird Gazette](cluster-research/workload-2/systems/archive/moosebird-gazette-2024.txt)
 
-| Panel | Caption for the board | What to display |
-| --- | --- | --- |
-| **Introduction** | In 2021, Site 03 recorded unusual radio bursts. Three years later, a patrol reported an antlered figure at the closed site. Could the two events be connected? | Put a moose silhouette beside the title. Underneath, draw a timeline: **2021 · Recording → 2024 · Sighting → 2026 · Investigation**. [Challenge briefing](workload%202.pdf) |
-| **Calibration** | In 2026, we tested the restored cluster with a known radio tone. It showed up clearly at **1406.4 MHz**, so we could see that our processing worked. | Circle the tone on the plot and label it **2026 test signal**. [Calibration plot](calibration/CAL-2026-001.png) |
-| **Workload 1 · Recover the recording** | We checked each of the four archive pieces against its recorded checksum. All four passed. Joining them in order gave us the ten-minute 2021 recording for our signal search. | Make four paper pieces labelled **00, 01, 02, 03**. Tick each one and join them into a strip. Draw an arrow from the strip to the 2A plot. [Recovery report](workload-1/SUMMARY.md) |
+## Calibration · Could we hear a signal we knew was there?
 
-## Middle row · Workload 2A → 2B → 2C → 2D
+We started the restored cluster and ran a calibration script through Slurm, its job scheduler. The graph showed a line at **1406.4 MHz** for about 40 seconds. That line was the test signal standing out from the background noise. We could now use the cluster to examine the mystery recording. [2026 calibration plot](calibration/CAL-2026-001.png)
 
-| Panel | Caption for the board | What to display |
-| --- | --- | --- |
-| **2A · What did we detect?** | Faint bursts recur near **1409 MHz**. A 78-second interval fits six of eight archived event times. A 39-second interval fits all eight but predicts eight extra bursts. The exact interval is uncertain. | Circle the faint bursts on the plot. Label them **2021 recording**. [Signal plot](workload-2a/plots/1409.000-1409.500/spectrogram.png) · [Timing results](workload-2a/SUMMARY.md) |
-| **2B · Where could the signal have come from?** | Of 27 simulations, a transmitter sending across open ground from the **North Service Yard** gave the closest match. The **South Equipment Compound** fit almost as well. | Put a pin at each location on the old map. Circle the computing annex beside the North Service Yard. [Site map](cluster-research/workload-2/systems/maps/site03-plan-1987.pdf) · [Simulation results](cluster-research/workload-2/propagation/NOTES-2B.md) |
-| **2C · How reliable was the old AI?** | The classifier correctly labelled **85%** of all 600 archived examples. We reproduced its published **94%** by counting only the 403 examples where it was at least 80% confident. | Put the two percentages side by side. Write **all 600 cases** under 85% and **403 high-confidence cases** under 94%. [Historical report](cluster-research/workload-2/ai-audit/historical-archive/2021-classifier-report.md) · [Evaluation records](cluster-research/workload-2/ai-audit/historical-archive/evaluation-records.csv) |
-| **2D · What about the moose?** | The 2021 logs confirm the recording finished, although the instrument settings are incomplete. In 2024, a patrol found footprints and a light near the computing annex and reported a figure that appeared to have antlers. In 2026, investigators recovered synthetic fur and two antler-shaped pieces. | Pin up two separate tags, **2024 · Patrol report** and **2026 · Recovery inventory**. Draw a dotted line from the annex on the map to the patrol tag. Label it **Same area, three years after the signal**. [Incident timeline](cluster-research/results/systems/timeline.json) · [Patrol report](cluster-research/workload-2/systems/archive/site03-security-incident-2024.txt) · [Recovery inventory](cluster-research/workload-2/systems/archive/site03-recovery-inventory-2026.txt) |
+## Workload 1 · Putting ten minutes back together
 
-## Bottom row · Our conclusion
+The 2021 recording survived in four pieces. Each piece matched the digital fingerprint kept in the archive. We joined pieces **00, 01, 02 and 03** in order, recovering the full ten minutes for the search. [Archive recovery record](workload-1/SUMMARY.md)
 
-Give the team’s conclusion the full width of the board.
+## Workload 2A · A rhythm in the recording
 
-> **A local transmitter could explain the 2021 radio bursts. Someone dressed as the Flying Moose of local legend could explain the 2024 sighting.** Our closest simulated radio source was near the annex where the patrol found signs of activity, but a second location fits the radio data almost as well. The fur and antler-shaped pieces could also have been unrelated items in storage. Who produced the signal, who the patrol saw, and whether the two events were connected remain unknown.
+Near **1409 MHz**, faint bursts kept coming back. We compared their timing with eight events listed in the old observing notes. A burst every **78 seconds** would account for six of the eight. A burst every **39 seconds** would account for all eight, but would also predict eight more that the notes never mention. We could see repetition. Its exact pace remains uncertain. [Burst plot](workload-2a/plots/1409.000-1409.500/spectrogram.png) · [Timing evidence](workload-2a/SUMMARY.md)
+
+## Workload 2B · Where might a transmitter have stood?
+
+We tested 27 ways a radio pulse could travel across the site. The closest match came from a simulated transmitter in the **North Service Yard**, sending across open ground near the computing annex. A transmitter in the **South Equipment Compound** produced a pulse almost as close to the recording. That leaves two plausible places on the map. [Site map](cluster-research/workload-2/systems/maps/site03-plan-1987.pdf) · [Simulation results](cluster-research/workload-2/propagation/NOTES-2B.md)
+
+## Workload 2C · Could we trust the old computer’s verdict?
+
+The old AI sorted radio observations into background noise, interference and short-lived signals. The 2021 report put its accuracy at **94%**. We reproduced that figure when we counted the 403 examples where the computer was at least 80% confident. Across all 600 examples, it got **85%** right. The harder cases mattered, and the published score alone could tell us little about who or what sent these particular bursts. [2021 report](cluster-research/workload-2/ai-audit/historical-archive/2021-classifier-report.md) · [Original scores](cluster-research/workload-2/ai-audit/historical-archive/evaluation-records.csv)
+
+## Workload 2D · What did the patrol actually see?
+
+**17 March 2021.** The computer logged the end of the recording at 09:10. Some instrument settings were missing, leaving gaps in our picture of the equipment that morning. [System records](cluster-research/results/systems/timeline.json)
+
+**12 April 2024.** Near the computing annex, the patrol found fresh footprints and a portable light beside an unsecured entrance. The patrol thought the tall figure might be wearing an antler-shaped head covering. Three days later, the newspaper tied the sighting to local folklore. [Patrol report](cluster-research/workload-2/systems/archive/site03-security-incident-2024.txt) · [15 April newspaper story](cluster-research/workload-2/systems/archive/moosebird-gazette-2024.txt)
+
+**21 September 2026.** A recovery crew found fabric covered in synthetic fur and two lightweight, antler-shaped pieces. The inventory leaves their owner, purpose and connection to the sighting open. [Recovery crew’s inventory](cluster-research/workload-2/systems/archive/site03-recovery-inventory-2026.txt)
+
+## Conclusion · One place, three years apart
+
+**A local transmitter could explain the 2021 bursts. A person dressed as the Flying Moose of local legend could explain the 2024 sighting.** The strongest link is the computing annex. Our closest radio simulation placed a transmitter nearby, and three years later the patrol found signs of entry there. The southern site also fits the radio evidence, and the fur and antler pieces could have been unrelated items in storage. Who sent the bursts, who the patrol saw, and whether they had anything to do with each other remain open questions.
