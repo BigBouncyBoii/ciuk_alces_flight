@@ -1,0 +1,18 @@
+# MIST SITE 03 — RECOVERED AUTHENTICATION RECORDS
+# Date: 2021-03-17
+# Source: site03-login01
+# Status: PARTIAL ARCHIVE
+# All timestamps: UTC
+
+2021-03-17T08:34:51Z site03-login01 sshd[1821]: Accepted publickey for ellis from 10.3.0.12 port 48210 ssh2
+2021-03-17T08:34:51Z site03-login01 systemd-logind[702]: New session 114 of user ellis.
+2021-03-17T08:58:42Z site03-login01 sshd[1904]: Accepted publickey for vale from 10.3.0.18 port 49322 ssh2
+2021-03-17T08:58:42Z site03-login01 systemd-logind[702]: New session 115 of user vale.
+2021-03-17T09:00:56Z site03-login01 sshd[1941]: Accepted publickey for mercer from 10.3.0.21 port 50118 ssh2
+2021-03-17T09:00:56Z site03-login01 systemd-logind[702]: New session 116 of user mercer.
+2021-03-17T09:04:07Z site03-login01 sshd[2017]: Accepted publickey for vale from 10.3.0.44 port 51732 ssh2
+2021-03-17T09:04:07Z site03-login01 systemd-logind[702]: New session 117 of user vale.
+2021-03-17T09:06:39Z site03-login01 systemd-logind[702]: Session 117 logged out. Waiting for processes to exit.
+2021-03-17T09:06:39Z site03-login01 systemd-logind[702]: Removed session 117.
+2021-03-17T09:13:02Z site03-login01 systemd-logind[702]: Session 116 logged out. Waiting for processes to exit.
+2021-03-17T09:13:02Z site03-login01 systemd-logind[702]: Removed session 116.

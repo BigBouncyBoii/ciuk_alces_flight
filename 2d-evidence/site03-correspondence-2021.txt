@@ -1,0 +1,109 @@
+MIST SITE 03 — RECOVERED INTERNAL CORRESPONDENCE
+ARCHIVE REF SITE03-COMMS-2021-0317
+SOURCE Partial operations correspondence export
+STATUS INCOMPLETE ARCHIVE
+
+------------------------------------------------------------
+MESSAGE 01
+DATE: 2021-03-17 08:18 UTC
+FROM: Morgan Ellis
+TO: Dr Evelyn Vale, Dr Rowan Mercer
+SUBJECT: Morning observation preparations
+
+The scheduled diagnostics are ready.
+
+Please remember that a successful hardware check does not
+establish that every configuration record is complete.
+
+Some of the older inventory references still require
+reconciliation with the facilities archive.
+
+I would appreciate it if nobody described this as
+"the computers being haunted" in the incident log.
+
+Morgan
+
+------------------------------------------------------------
+MESSAGE 02
+DATE: 2021-03-17 09:24 UTC
+FROM: Dr Evelyn Vale
+TO: Morgan Ellis, Dr Rowan Mercer
+SUBJECT: OBS-2021-0317-B — configuration records
+
+The observation completed, but I have not been able to
+establish a complete configuration baseline for the session.
+
+I requested an inventory during the observation. The
+returned record was partial.
+
+Until we can reconstruct the missing configuration history,
+I do not think we should treat the observation as fully
+characterised.
+
+Evelyn
+
+------------------------------------------------------------
+MESSAGE 03
+DATE: 2021-03-17 11:06 UTC
+FROM: Dr Rowan Mercer
+TO: Alex Reed
+CC: Dr Evelyn Vale
+SUBJECT: Preliminary classifier assessment
+
+The classifier produced a strong result on the selected
+evaluation material.
+
+I would prefer to circulate the preliminary figures with
+the current reporting scope clearly identified, rather than
+delay all discussion until every outstanding systems record
+has been recovered.
+
+The results are useful, but they should not be represented
+as independent confirmation of the signal's origin.
+
+Rowan
+
+------------------------------------------------------------
+MESSAGE 04
+DATE: 2021-03-18 10:32 UTC
+FROM: Alex Reed
+TO: Declan Stone
+CC: Dr Rowan Mercer
+SUBJECT: Observation review — status
+
+I have approved circulation of the preliminary review
+summary on the understanding that its limitations remain
+attached.
+
+This is not approval of a final explanation for the
+observation.
+
+Please confirm which supporting records are included in
+the circulated package and which remain outstanding.
+
+Alex
+
+------------------------------------------------------------
+MESSAGE 05
+DATE: 2021-03-18 14:17 UTC
+FROM: Declan Stone
+TO: Alex Reed
+SUBJECT: RE: Observation review — status
+
+The circulated package contains the observation summary,
+classifier report and available operations extracts.
+
+The configuration comparison is not included because the
+baseline record was unavailable in the recovered material.
+
+I have retained the outstanding-records note in the
+internal review file.
+
+There are differing views about whether the available
+material is sufficient to close the immediate review.
+I have not recorded a final determination.
+
+Declan
+
+------------------------------------------------------------
+END OF RECOVERED CORRESPONDENCE
