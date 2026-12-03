@@ -41,7 +41,7 @@ Open a relevant text file with `less`. In a long file, type `/calib` and press E
 
 | Item | Team entry |
 | --- | --- |
-| Calibration output file or job ID | |
+| Calibration output file or job ID | Job 8 on node01 → `~/research/results/CAL-2026-001.png`, log `calibration-8.log` ([details](calibration/README.md)) |
 | Archive reference file and line | |
 | Expected and actual result | |
-| Observation and supporting evidence | |
+| Observation and supporting evidence | Narrow-band signal at 1406.4 MHz from t = 65 to 104 s, about 12σ above noise ([spectrogram](calibration/CAL-2026-001.png)) |
