@@ -1,0 +1,9 @@
+asset_id,facility_code,asset_class,last_recorded_status
+INF-OBS-02,S03-OBS,instrument-interface,ACTIVE-2021
+INF-OBS-06,S03-OBS,signal-distribution,RETIRED
+INF-NSY-04,S03-NY,network-distribution,ARCHIVED
+INF-NSY-09,S03-NY,power-distribution,RETIRED
+INF-SC-07,S03-SC,environmental-monitor,ACTIVE-2021
+INF-SC-12,S03-SC,network-distribution,ARCHIVED
+INF-OPS-11,S03-OPS,network-switch,ACTIVE-2021
+INF-OPS-15,S03-OPS,power-distribution,RETIRED
