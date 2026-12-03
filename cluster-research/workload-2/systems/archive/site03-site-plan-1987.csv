@@ -1,0 +1,12 @@
+feature_id,feature_type,label,x,y,status
+S03-OBS,site_area,Old Observatory Grounds,40,75,RECORDED
+S03-NY,site_area,North Service Yard,40,35,RECORDED
+S03-SC,site_area,South Equipment Compound,40,115,RECORDED
+S03-OPS,site_area,Main Operations Building,145,95,RECORDED
+RX-01,instrument,Observation Receiver,160,75,RECORDED
+B-01,building,Observatory Support Wing,65,75,RECORDED
+B-02,building,West Stores,25,55,RECORDED
+B-03,building,Annex 03,45,35,RECORDED
+B-04,building,Maintenance Workshop,55,115,RECORDED
+B-05,building,Administration Block,145,95,RECORDED
+B-06,building,Generator House,120,110,RECORDED

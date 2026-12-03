@@ -1,0 +1,11 @@
+MIST Instrument Calibration
+Job ID: 8
+Compute node: node01
+Preparing calibration observation...
+Checking instrument reference and processing environment...
+Preparation complete.
+Starting observation processing...
+Spectrogram created: /users/miststudent/research/results/CAL-2026-001.png
+Frequency channels: 128
+Observation duration: 180 seconds
+Calibration processing complete.

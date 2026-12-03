@@ -1,0 +1,10 @@
+id,environment,source
+0,open,A
+1,building,A
+2,building,B
+3,ridge,C
+4,open,B
+5,open,C
+6,building,C
+7,ridge,A
+8,ridge,B

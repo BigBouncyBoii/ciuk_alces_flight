@@ -1,0 +1,13 @@
+MIST custom experiment 17
+Environment: building
+Source: C
+Resolution: 1x
+Pulse width: 12
+Compute node: node03
+Started: 2026-12-03T15:57:20+00:00
+Peak receiver step: 359
+Simulation complete: 800 time steps
+Receiver measurements: receiver.csv
+Elapsed wall time: 0.404 seconds
+PASS: Custom experiment 17 plotted; NRMSE 0.04534
+Custom experiment 17 complete

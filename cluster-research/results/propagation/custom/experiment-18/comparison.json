@@ -1,0 +1,8 @@
+{
+  "id": 18,
+  "environment": "building",
+  "source": "C",
+  "resolution": 1,
+  "pulse_width": 16,
+  "nrmse": 0.05078942
+}

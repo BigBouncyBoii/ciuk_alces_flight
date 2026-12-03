@@ -1,0 +1,5 @@
+experiment=investigation01
+time_window=9
+frequency_window=11
+threshold=4.5
+bands=8

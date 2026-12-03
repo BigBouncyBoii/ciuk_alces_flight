@@ -1,0 +1,23 @@
+{
+  "experiments": [
+    "trial-small",
+    "trial-medium"
+  ],
+  "accuracy": [
+    82.66666666666667,
+    83.0
+  ],
+  "balanced_accuracy": [
+    82.66666666666667,
+    83.0
+  ],
+  "training_seconds": [
+    0.14911948000008124,
+    0.3993447040002138
+  ],
+  "class_order": [
+    "BACKGROUND",
+    "RFI",
+    "TRANSIENT"
+  ]
+}

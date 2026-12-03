@@ -1,0 +1,4 @@
+
+trial-small --trees 50 --depth 4 --min-leaf 1
+trial-medium --trees 100 --depth 8 --min-leaf 2
+trial-large --trees 200 --depth 12 --min-leaf 4

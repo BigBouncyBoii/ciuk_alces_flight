@@ -1,0 +1,8 @@
+{
+  "id": 19,
+  "environment": "ridge",
+  "source": "A",
+  "resolution": 1,
+  "pulse_width": 8,
+  "nrmse": 0.07908896
+}

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="786" viewBox="0 0 1200 786">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="600.0" y="38" font-size="25" fill="#173b52" text-anchor="middle" font-weight="bold">Historical Timing Comparison</text>
+<text x="600.0" y="67" font-size="15" fill="#405568" text-anchor="middle" font-weight="normal">Frequency investigation: 1412.000-1412.500 MHz | task-2-rank-1</text>
+<text x="600.0" y="93" font-size="15" fill="#405568" text-anchor="middle" font-weight="normal">Period: 69.250 s    Historical phase: 48.200 s</text>
+<text x="600.0" y="114" font-size="13" fill="#405568" text-anchor="middle" font-weight="normal">Current observation phase: 13.500 s | Historical clock independently aligned</text>
+<line x1="150.00" y1="125" x2="150.00" y2="611" stroke="#e0e7eb" stroke-width="1"/>
+<text x="150.00" y="638" font-size="12" fill="#526575" text-anchor="middle" font-weight="normal">0</text>
+<line x1="249.50" y1="125" x2="249.50" y2="611" stroke="#e0e7eb" stroke-width="1"/>
+<text x="249.50" y="638" font-size="12" fill="#526575" text-anchor="middle" font-weight="normal">60</text>
+<line x1="349.00" y1="125" x2="349.00" y2="611" stroke="#e0e7eb" stroke-width="1"/>
+<text x="349.00" y="638" font-size="12" fill="#526575" text-anchor="middle" font-weight="normal">120</text>
+<line x1="448.50" y1="125" x2="448.50" y2="611" stroke="#e0e7eb" stroke-width="1"/>
+<text x="448.50" y="638" font-size="12" fill="#526575" text-anchor="middle" font-weight="normal">180</text>
+<line x1="548.00" y1="125" x2="548.00" y2="611" stroke="#e0e7eb" stroke-width="1"/>
+<text x="548.00" y="638" font-size="12" fill="#526575" text-anchor="middle" font-weight="normal">240</text>
+<line x1="647.50" y1="125" x2="647.50" y2="611" stroke="#e0e7eb" stroke-width="1"/>
+<text x="647.50" y="638" font-size="12" fill="#526575" text-anchor="middle" font-weight="normal">300</text>
+<line x1="747.00" y1="125" x2="747.00" y2="611" stroke="#e0e7eb" stroke-width="1"/>
+<text x="747.00" y="638" font-size="12" fill="#526575" text-anchor="middle" font-weight="normal">360</text>
+<line x1="846.50" y1="125" x2="846.50" y2="611" stroke="#e0e7eb" stroke-width="1"/>
+<text x="846.50" y="638" font-size="12" fill="#526575" text-anchor="middle" font-weight="normal">420</text>
+<line x1="946.00" y1="125" x2="946.00" y2="611" stroke="#e0e7eb" stroke-width="1"/>
+<text x="946.00" y="638" font-size="12" fill="#526575" text-anchor="middle" font-weight="normal">480</text>
+<line x1="1045.50" y1="125" x2="1045.50" y2="611" stroke="#e0e7eb" stroke-width="1"/>
+<text x="1045.50" y="638" font-size="12" fill="#526575" text-anchor="middle" font-weight="normal">540</text>
+<line x1="1145.00" y1="125" x2="1145.00" y2="611" stroke="#e0e7eb" stroke-width="1"/>
+<text x="1145.00" y="638" font-size="12" fill="#526575" text-anchor="middle" font-weight="normal">600</text>
+<text x="600.0" y="669" font-size="15" fill="#263746" text-anchor="middle" font-weight="normal">Time from observation start (seconds)</text>
+<text x="135" y="157.0" font-size="13" fill="#b35330" text-anchor="end" font-weight="bold">Predictions</text>
+<line x1="229.93" y1="125" x2="229.93" y2="611" stroke="#d98c6b" stroke-width="1" stroke-dasharray="4 5" opacity="0.45"/>
+<line x1="229.93" y1="139.00" x2="229.93" y2="165.00" stroke="#b35330" stroke-width="3"/>
+<line x1="344.77" y1="125" x2="344.77" y2="611" stroke="#d98c6b" stroke-width="1" stroke-dasharray="4 5" opacity="0.45"/>
+<line x1="344.77" y1="139.00" x2="344.77" y2="165.00" stroke="#b35330" stroke-width="3"/>
+<line x1="459.61" y1="125" x2="459.61" y2="611" stroke="#d98c6b" stroke-width="1" stroke-dasharray="4 5" opacity="0.45"/>
+<line x1="459.61" y1="139.00" x2="459.61" y2="165.00" stroke="#b35330" stroke-width="3"/>
+<line x1="574.45" y1="125" x2="574.45" y2="611" stroke="#d98c6b" stroke-width="1" stroke-dasharray="4 5" opacity="0.45"/>
+<line x1="574.45" y1="139.00" x2="574.45" y2="165.00" stroke="#b35330" stroke-width="3"/>
+<line x1="689.29" y1="125" x2="689.29" y2="611" stroke="#d98c6b" stroke-width="1" stroke-dasharray="4 5" opacity="0.45"/>
+<line x1="689.29" y1="139.00" x2="689.29" y2="165.00" stroke="#b35330" stroke-width="3"/>
+<line x1="804.13" y1="125" x2="804.13" y2="611" stroke="#d98c6b" stroke-width="1" stroke-dasharray="4 5" opacity="0.45"/>
+<line x1="804.13" y1="139.00" x2="804.13" y2="165.00" stroke="#b35330" stroke-width="3"/>
+<line x1="918.97" y1="125" x2="918.97" y2="611" stroke="#d98c6b" stroke-width="1" stroke-dasharray="4 5" opacity="0.45"/>
+<line x1="918.97" y1="139.00" x2="918.97" y2="165.00" stroke="#b35330" stroke-width="3"/>
+<line x1="1033.81" y1="125" x2="1033.81" y2="611" stroke="#d98c6b" stroke-width="1" stroke-dasharray="4 5" opacity="0.45"/>
+<line x1="1033.81" y1="139.00" x2="1033.81" y2="165.00" stroke="#b35330" stroke-width="3"/>
+<text x="135" y="211.0" font-size="13" fill="#176b8a" text-anchor="end" font-weight="normal">MIST-01</text>
+<line x1="216.67" y1="206.00" x2="226.62" y2="206.00" stroke="#176b8a" stroke-width="4"/>
+<line x1="216.67" y1="197.00" x2="216.67" y2="215.00" stroke="#176b8a" stroke-width="2"/>
+<line x1="226.62" y1="197.00" x2="226.62" y2="215.00" stroke="#176b8a" stroke-width="2"/>
+<circle cx="221.64" cy="206.00" r="6" fill="#176b8a"/>
+<text x="135" y="265.0" font-size="13" fill="#176b8a" text-anchor="end" font-weight="normal">MIST-02</text>
+<line x1="344.69" y1="260.00" x2="354.64" y2="260.00" stroke="#176b8a" stroke-width="4"/>
+<line x1="344.69" y1="251.00" x2="344.69" y2="269.00" stroke="#176b8a" stroke-width="2"/>
+<line x1="354.64" y1="251.00" x2="354.64" y2="269.00" stroke="#176b8a" stroke-width="2"/>
+<circle cx="349.66" cy="260.00" r="6" fill="#176b8a"/>
+<text x="135" y="319.0" font-size="13" fill="#176b8a" text-anchor="end" font-weight="normal">MIST-03</text>
+<line x1="410.52" y1="314.00" x2="420.47" y2="314.00" stroke="#176b8a" stroke-width="4"/>
+<line x1="410.52" y1="305.00" x2="410.52" y2="323.00" stroke="#176b8a" stroke-width="2"/>
+<line x1="420.47" y1="305.00" x2="420.47" y2="323.00" stroke="#176b8a" stroke-width="2"/>
+<circle cx="415.50" cy="314.00" r="6" fill="#176b8a"/>
+<text x="135" y="373.0" font-size="13" fill="#176b8a" text-anchor="end" font-weight="normal">MIST-04</text>
+<line x1="539.05" y1="368.00" x2="548.99" y2="368.00" stroke="#176b8a" stroke-width="4"/>
+<line x1="539.05" y1="359.00" x2="539.05" y2="377.00" stroke="#176b8a" stroke-width="2"/>
+<line x1="548.99" y1="359.00" x2="548.99" y2="377.00" stroke="#176b8a" stroke-width="2"/>
+<circle cx="544.02" cy="368.00" r="6" fill="#176b8a"/>
+<text x="135" y="427.0" font-size="13" fill="#176b8a" text-anchor="end" font-weight="normal">MIST-05</text>
+<line x1="669.39" y1="422.00" x2="679.34" y2="422.00" stroke="#176b8a" stroke-width="4"/>
+<line x1="669.39" y1="413.00" x2="669.39" y2="431.00" stroke="#176b8a" stroke-width="2"/>
+<line x1="679.34" y1="413.00" x2="679.34" y2="431.00" stroke="#176b8a" stroke-width="2"/>
+<circle cx="674.37" cy="422.00" r="6" fill="#176b8a"/>
+<text x="135" y="481.0" font-size="13" fill="#176b8a" text-anchor="end" font-weight="normal">MIST-06</text>
+<line x1="797.91" y1="476.00" x2="807.86" y2="476.00" stroke="#176b8a" stroke-width="4"/>
+<line x1="797.91" y1="467.00" x2="797.91" y2="485.00" stroke="#176b8a" stroke-width="2"/>
+<line x1="807.86" y1="467.00" x2="807.86" y2="485.00" stroke="#176b8a" stroke-width="2"/>
+<circle cx="802.89" cy="476.00" r="6" fill="#176b8a"/>
+<text x="135" y="535.0" font-size="13" fill="#176b8a" text-anchor="end" font-weight="normal">MIST-07</text>
+<line x1="929.09" y1="530.00" x2="939.04" y2="530.00" stroke="#176b8a" stroke-width="4"/>
+<line x1="929.09" y1="521.00" x2="929.09" y2="539.00" stroke="#176b8a" stroke-width="2"/>
+<line x1="939.04" y1="521.00" x2="939.04" y2="539.00" stroke="#176b8a" stroke-width="2"/>
+<circle cx="934.06" cy="530.00" r="6" fill="#176b8a"/>
+<text x="135" y="589.0" font-size="13" fill="#176b8a" text-anchor="end" font-weight="normal">MIST-08</text>
+<line x1="1057.27" y1="584.00" x2="1067.22" y2="584.00" stroke="#176b8a" stroke-width="4"/>
+<line x1="1057.27" y1="575.00" x2="1057.27" y2="593.00" stroke="#176b8a" stroke-width="2"/>
+<line x1="1067.22" y1="575.00" x2="1067.22" y2="593.00" stroke="#176b8a" stroke-width="2"/>
+<circle cx="1062.25" cy="584.00" r="6" fill="#176b8a"/>
+<text x="600.0" y="706" font-size="15" fill="#173b52" text-anchor="middle" font-weight="bold">Archive coverage: 25.0%     |     Prediction precision: 25.0%     |     Mean timing error: 1.85 s</text>
+<text x="600.0" y="741" font-size="12" fill="#526575" text-anchor="middle" font-weight="normal">Blue: archived measurements and uncertainty. Orange: predicted recurrence events.</text>
+<text x="600.0" y="763" font-size="12" fill="#526575" text-anchor="middle" font-weight="normal">Visual proximity does not establish a match. Statistics are calculated by the student C++ program.</text>
+</g>
+</svg>

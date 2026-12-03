@@ -1,0 +1,83 @@
+========================================================
+                     MIST SITE 03
+               EQUIPMENT MAINTENANCE LOG
+========================================================
+
+ARCHIVE REF: SITE03-MAINT-2021-0317
+DATE:        17 MARCH 2021
+RECORDED BY: Morgan Ellis, Systems Administrator
+STATUS:      PARTIAL RECORD
+
+--------------------------------------------------------
+SITE 03 INSTRUMENT INTERFACE
+--------------------------------------------------------
+
+08:35  ROUTINE HARDWARE INSPECTION
+
+       Instrument interface responsive.
+       No faults reported during inspection.
+
+       M. ELLIS:
+       "Yes, I checked it. Yes, it was working.
+        Yes, I wrote that down."
+
+08:50  SCHEDULED DIAGNOSTIC
+
+       Operations diagnostic initiated.
+       Instrument interface available.
+
+08:57  DIAGNOSTIC COMPLETED
+
+       No hardware faults reported.
+       Diagnostic session closed.
+
+09:00  OBSERVATION SESSION STARTED
+
+       Observation: OBS-2021-0317-B
+       Instrument status: OPERATIONAL
+
+09:10  OBSERVATION SESSION ENDED
+
+       Observation recording completed.
+
+09:14  POST-SESSION HARDWARE CHECK
+
+       Instrument interface responsive.
+       No new hardware faults reported.
+
+       M. ELLIS:
+       "If anyone borrows my diagnostic toolkit,
+        kindly return the actual tools as well
+        as the empty box."
+
+--------------------------------------------------------
+FOLLOW-UP RECORD
+--------------------------------------------------------
+
+Configuration records: INCOMPLETE
+
+Available maintenance documentation does not
+include a complete configuration history for
+the observation period.
+
+No further hardware maintenance entries were
+recovered for this session.
+
+--------------------------------------------------------
+MIST OPERATIONS NOTICE
+--------------------------------------------------------
+
+The Site 03 maintenance office reminds all
+personnel that:
+
+1. The diagnostic toolkit is not communal.
+2. The maintenance log is not a complaints book.
+3. The coffee machine is not part of the
+   instrument interface.
+
+Previous attempts to clarify item 3 have
+been unsuccessful.
+
+========================================================
+                    END OF RECORD
+========================================================

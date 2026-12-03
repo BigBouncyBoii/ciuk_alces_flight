@@ -1,0 +1,13 @@
+MIST custom experiment 7
+Environment: open
+Source: C
+Resolution: 1x
+Pulse width: 8
+Compute node: node02
+Started: 2026-12-03T15:57:16+00:00
+Peak receiver step: 360
+Simulation complete: 800 time steps
+Receiver measurements: receiver.csv
+Elapsed wall time: 0.406 seconds
+PASS: Custom experiment 7 plotted; NRMSE 0.12083
+Custom experiment 7 complete

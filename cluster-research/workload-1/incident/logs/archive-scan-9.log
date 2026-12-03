@@ -1,0 +1,18 @@
+MIST ARCHIVE RECOVERY SERVICE
+=============================
+Service: archive-indexer
+Archive: MIST-2021
+Status: RECOVERY REQUEST RECEIVED
+
+Job ID: 9
+Compute node: node01
+Started: 2026-12-03 14:34:56 UTC
+
+Scanning archived observation index...
+SCAN 1/3: LEGACY ARCHIVE DISCOVERY
+Archive collection: MIST-2021
+Institution: Moosebird Institute of Supercomputing and Technology
+Archive status: HISTORICAL INDEX DETECTED
+Recovery note: Original archive catalogue remains available.
+
+Scan completed.

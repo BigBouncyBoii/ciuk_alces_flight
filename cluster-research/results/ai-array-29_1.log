@@ -1,0 +1,21 @@
+========================================
+MIST SITE 03 — PARALLEL MODEL TRAINING
+========================================
+Array job: 29
+Task: 1
+Compute node: node01
+Experiment: trial-small
+Parameters: --trees 50 --depth 4 --min-leaf 1
+
+MIST MODEL TRAINING COMPLETE
+========================================
+Experiment: trial-small
+Trees: 50
+Maximum depth: 4
+Minimum leaf samples: 1
+Validation accuracy: 82.67%
+Balanced accuracy: 82.67%
+Training time: 0.149s
+Results: /users/miststudent/research/results/ai-training/trial-small
+
+Experiment trial-small complete.

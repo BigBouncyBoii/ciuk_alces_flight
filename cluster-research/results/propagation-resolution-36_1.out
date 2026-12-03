@@ -1,0 +1,8 @@
+MIST resolution experiment: 1x
+Compute node: node01
+Started: 2026-12-03T15:39:20+00:00
+Peak receiver step: 360
+Simulation complete: 800 time steps
+Receiver measurements: receiver.csv
+Elapsed wall time: 0.400 seconds
+Resolution 1x complete
