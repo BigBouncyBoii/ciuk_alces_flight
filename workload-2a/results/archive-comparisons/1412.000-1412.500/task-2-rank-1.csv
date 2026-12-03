@@ -1,0 +1,2 @@
+period,phase,predicted,archived,matched,match_fraction,prediction_precision,mean_error_seconds,observation_phase_seconds
+69.2500,48.2000,8,8,2,0.2500,0.2500,1.8500,13.5000
