@@ -1,5 +1,7 @@
 # Workload 2B: Radio Propagation
 
+**The Case of the Mysterious Transmission** asks which source and propagation conditions best explain the archived receiver trace. Allow 35–45 minutes, up to 60 minutes including computation and discussion. [Printed briefing, RAD pages 1–6](../2b.pdf)
+
 **Marks:** 18. **Required for scoring:** four configurations, four receiver comparisons and three resolution levels ([TECHNICAL-COMPLETION.md](../cluster-research/workload-2/TECHNICAL-COMPLETION.md)).
 
 Cluster files: `~/research/workload-2/propagation/` (copy in [cluster-research/workload-2/propagation/](../cluster-research/workload-2/propagation/)). Quick reference: [README](../cluster-research/workload-2/propagation/README.md).
@@ -12,7 +14,7 @@ The simulator `wave.cpp` models a radio pulse on a 200 × 150 grid. The receiver
 
 | Setting | Options |
 | --- | --- |
-| Source | **A** (40, 75), directly in line with the receiver · **B** (40, 35) · **C** (40, 115) |
+| Source | **A** Old Observatory Grounds (40, 75), directly in line with the receiver · **B** North Service Yard (40, 35) · **C** South Equipment Compound (40, 115) |
 | Environment | **open** · **building** · **ridge** |
 | Resolution (resolution and custom runs) | 1×, 2×, 4× |
 | Pulse width (custom runs) | 8, 12, 16 |
@@ -21,11 +23,21 @@ Each run's simulated receiver signal is compared with the archive recording usin
 
 ## Steps
 
+### What the printed briefing asks for
+
+1. **Compare possible transmission paths (RAD 1–3).** Choose four of the nine supplied configurations covering at least two sources and two environments. Plot each one. In **Propagation Experiments**, inspect the wavefield, receiver trace and comparison with the archive. Compare arrival time, signal shape, later activity and NRMSE. Hold the source fixed to test the environment, or hold the environment fixed to test the source.
+2. **Challenge the leading explanation (RAD 3–4).** Choose at least one additional supplied configuration. Write down the expected outcome **before running it**, then run and plot it and compare the result with the prediction. Shortlist up to three hypotheses in the viewer, including a leader and at least one plausible alternative.
+3. **Test numerical reliability (RAD 4–5).** Keep one promising source and environment fixed. Run it at 1×, 2× and 4× resolution and generate one comparison. In **Computational Resolution**, inspect whether the 2× and 4× simulated curves move closer together in arrival time and shape. Compare runtimes and explain whether the extra cost changed the interpretation. Agreement between simulated curves tests convergence. Agreement with the archived trace tests the fit to the observation.
+4. **Design a custom experiment (RAD 5–6).** Choose a question, record your prediction, and add a configuration with a unique ID to `custom_experiments.csv`. Choose the source, environment, resolution and pulse width from the table above. Submit the job, then inspect its wavefield, receiver measurements and archive comparison in **Your Custom Experiments**. Explain what you changed, why, and whether the outcome supported your prediction. One purposeful custom experiment is sufficient.
+
+### Cluster commands and team progress
+
 Run everything from `cd ~/research` on the cluster.
 
 - [x] **1. Build the simulators.** Run `bash workload-2/propagation/build.sh`. Expect `PASS: All three MIST propagation models compiled successfully.`
 - [x] **2. Run four supplied experiments** from [experiments.csv](../cluster-research/workload-2/propagation/experiments.csv), for example IDs 0, 2, 5 and 7, which cover every environment and every source: `sbatch --array=0,2,5,7 workload-2/propagation/run_experiments.sh` (job 32)
 - [x] **3. Plot and compare each one** once `squeue -u "$USER"` is empty: `bash workload-2/propagation/plot_experiment.sh N` for N in 0, 2, 5 and 7.
+- [ ] Record the prediction and result for the additional supplied configuration and save the hypothesis shortlist in the viewer (RAD 3–4).
 - [x] **4. Run the resolution comparison (job 36).** Submit `sbatch --export=ALL,MIST_ENV=open,MIST_SOURCE=C --array=1,2,4 workload-2/propagation/run_resolution.sh`, then run `bash workload-2/propagation/plot_resolution.sh open C`.
 - [x] **5. Run a custom experiment (required), done as a 27-run sweep in job 90.** Add a line to `workload-2/propagation/custom_experiments.csv`, such as `1,building,B,2,12`, then run `sbatch --array=1 workload-2/propagation/run_custom.sh`. Use a new ID for every run.
 - [ ] **6. Check jobs** with `sacct -u "$USER" --format=JobID,JobName,State,ExitCode`. Each must show COMPLETED with exit code 0:0.
@@ -104,9 +116,13 @@ Findings:
 
 ## Evidence board
 
-The printed 2B briefing lists four evidence items. It hasn't been scanned yet, so add them here once you have it.
+Use the four entries requested on RAD page 6. The team's recorded results below can support each entry. Include the relevant configurations, numerical results and one or two plots. [Handout](../2b.pdf#page=6)
 
-1.
-2.
-3.
-4.
+| Required entry | Evidence to use |
+| --- | --- |
+| **Leading explanation** — give the most likely source and environment. | North Service Yard (B), open terrain, pulse width 12 at 1× gave the closest tested match, NRMSE **0.0135**. |
+| **Alternative explanation** — explain why another configuration remains plausible. | South Equipment Compound (C) under the same conditions scored **0.0159**. B and C lie on opposite sides of the receiver centreline at equal offsets, and both traces fit closely. |
+| **Numerical reliability** — explain accuracy and computational cost. | For open/C, runtime rose from **0.400 s** at 1× to **3.019 s** at 2× and **24.840 s** at 4×. Archive NRMSE rose from **0.0159** to **0.0711** and **0.0778**. Use the resolution overlay to judge whether timing and shape converge between 2× and 4×. |
+| **Custom experiment** — describe the change, result and interpretation. | At open/B and 1×, pulse widths 8, 12 and 16 gave NRMSE **0.1239**, **0.0135** and **0.0309**. Width 12 best reproduced the archive among those three. |
+
+- [ ] Attach one or two viewer plots that support the board, such as the archive overlay for open/B and the three-resolution comparison for open/C.
