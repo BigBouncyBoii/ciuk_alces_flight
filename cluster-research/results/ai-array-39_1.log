@@ -1,0 +1,13 @@
+========================================
+MIST SITE 03 — PARALLEL MODEL TRAINING
+========================================
+Array job: 39
+Task: 1
+Compute node: node01
+Experiment: trial-small
+Parameters: --trees 50 --depth 4 --min-leaf 1
+
+usage: train_model.py [-h] --name NAME [--trees TREES] [--depth DEPTH]
+                      [--min-leaf MIN_LEAF] [--max-features {sqrt,log2,all}]
+                      [--class-weight {none,balanced}]
+train_model.py: error: Experiment 'trial-small' already exists

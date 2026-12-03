@@ -26,7 +26,11 @@ def calculate_accuracy(records):
     # Divide by the number of records.
     # Return None if there are no records.
 
-    raise NotImplementedError("Complete TODO 1")
+    if not records:
+        return None
+    correct = sum(1 for r in records
+                  if r["reference_class"].strip() == r["predicted_class"].strip())
+    return correct / len(records)
 
 
 def calculate_recall(records, class_name):
@@ -37,7 +41,9 @@ def calculate_recall(records, class_name):
     # Calculate the fraction correctly classified.
     # Return None if the class has no observations.
 
-    raise NotImplementedError("Complete TODO 2")
+    in_class = [r for r in records
+                if r["reference_class"].strip() == class_name]
+    return calculate_accuracy(in_class)
 
 
 
@@ -50,7 +56,11 @@ def calculate_confusion_matrix(records):
     # Columns represent predicted classes.
     # Count observations for every reference/predicted pair.
 
-    raise NotImplementedError("Complete TODO 3")
+    index = {name: i for i, name in enumerate(CLASSES)}
+    matrix = [[0] * len(CLASSES) for _ in CLASSES]
+    for r in records:
+        matrix[index[r["reference_class"].strip()]][index[r["predicted_class"].strip()]] += 1
+    return matrix
 
 
 def publish_confusion_matrix(matrix):
