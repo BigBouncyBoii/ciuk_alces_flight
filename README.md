@@ -2,6 +2,8 @@
 
 Team notes for the **CIUK 2026 Student Cluster Challenge** (MIST Site 03 scenario).
 
+[Evidence report and board plan · The Signal and the Flying Moose](evidence-report.md)
+
 ## Team summary
 
 On 17 March 2021, before the institute closed, Site 03 recorded ten minutes of radio data. In 2026 our team tested the restored cluster, verified all four pieces of the recording and put them back together. We used that recording and the site archives to investigate two questions. What produced the radio bursts? What did people see at the abandoned site three years later? [Challenge briefing](workload%202.pdf) · [Archive recovery](workload-1/SUMMARY.md)
